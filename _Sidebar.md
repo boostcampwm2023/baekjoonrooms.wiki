@@ -1,4 +1,4 @@
-> <h2> 🦊 What's your ETA? </h2>
+> <h2 color="black"> 🦊 What's your ETA? </h2>
 
 ### 팀 소개
 
