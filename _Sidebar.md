@@ -4,5 +4,8 @@
 
 ## 🌩️ 백준룸즈
 
+### 기획
+
+### [백로그](https://github.com/orgs/boostcampwm2023/projects/42/views/2)
 
 
