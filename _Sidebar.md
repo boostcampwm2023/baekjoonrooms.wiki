@@ -22,7 +22,10 @@
 
 #### [깃 컨벤션](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-> ## 1주차 기록
+> 
+
+<details>
+<summary>## 1주차 기록</summary>
 
 #### 스프린트 계획 회의
 
@@ -43,6 +46,10 @@
 #### 피어 세션
 
 #### 멘토링 일지
+
+</details>
+
+
 
 > ## 2주차 기록
 
