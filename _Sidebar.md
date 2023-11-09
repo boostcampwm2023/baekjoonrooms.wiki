@@ -30,7 +30,7 @@
 
 #### 월요일 데일리 스크럼
 
-#### 화요일 데일리 스크럼
+#### [화요일 데일리 스크럼](https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 #### 수요일 데일리 스크럼
 
