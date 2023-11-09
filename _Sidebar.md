@@ -2,7 +2,7 @@
 
 > ## 🦊 What's your ETA?
 
-#### [팀 소개](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+#### [팀 소개](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80-eta-%EC%86%8C%EA%B0%9C)
 
 > ## 🌩️ 백준룸즈
 
@@ -20,9 +20,9 @@
 
 > ## 그라운드 룰
 
-#### [팀 규칙](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80-%EA%B7%9C%EC%B9%99)
-
 #### [깃 컨벤션](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+#### [팀 규칙](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 > ## 1주차 기록
 
