@@ -1,157 +1,94 @@
-<br />
-
-> ## 🦊 What's your ETA?
-
-#### [팀 소개](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80-eta-%EC%86%8C%EA%B0%9C)
-
-> ## 🌩️ 백준룸즈
-
-#### [프로젝트 소개](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-
-#### 기획 및 디자인
-
-#### 아키텍쳐 구조도
-
-#### 기술 스택
-
-#### API 명세서
-
-#### [백로그](https://github.com/orgs/boostcampwm2023/projects/42/views/2)
-
-> ## 그라운드 룰
-
-#### [팀 규칙](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-
-#### [깃 컨벤션](https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-> ## 1주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### [화요일 데일리 스크럼](https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링 일지
-
-> ## 2주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### 화요일 데일리 스크럼
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링
-
-> ## 3주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### 화요일 데일리 스크럼
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링 일지
-
-> ## 4주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### 화요일 데일리 스크럼
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링 일지
-
-> ## 5주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### 화요일 데일리 스크럼
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링 일지
-
-> ## 6주차 기록
-
-#### 스프린트 계획 회의
-
-#### 월요일 데일리 스크럼
-
-#### 화요일 데일리 스크럼
-
-#### 수요일 데일리 스크럼
-
-#### 목요일 데일리 스크럼
-
-#### 금요일 데일리 스크럼
-
-#### 데모 발표
-
-#### 주간 회고
-
-#### 피어 세션
-
-#### 멘토링 일지
+# 🦊 What's your ETA?
+
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80-eta-%EC%86%8C%EA%B0%9C">팀소개</a>
+
+# 🌩️ 백준룸즈
+
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">프로젝트 소개</a>
+
+- <a href="">기획 및 디자인</a>
+
+- <a href="">아키텍쳐 구조도</a>
+
+- <a href="">기술 스택</a>
+
+- <a href="">API 명세서</a>
+
+- <a href="https://github.com/orgs/boostcampwm2023/projects/42/views/2">백로그</a>
+
+# 🎯 그라운드 룰
+
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">팀 규칙</a>
+
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a>
+
+# 📝 팀 기록
+
+<details>
+  <summary>데일리 스크럼</summary>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>회의록</summary>
+  <ul>
+    <li><a href="">1108 회의록</a></li>
+    <li><a href="">1109 회의록</a></li>
+    <li><a href="">1110 회의록</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>스프린트 계획 회의</summary>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>팀 회고</summary>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>개인 회고</summary>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>멘토링 일지</summary>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+</details>
