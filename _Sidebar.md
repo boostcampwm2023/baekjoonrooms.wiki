@@ -84,7 +84,7 @@
 <details>
   <summary>멘토링 일지</summary>
   <ul>
-    <li><a href="">1주차</a></li>
+    <li><a href="https://www.notion.so/boostcamp-wm/week1-9c43ef09c7344efd92c379704ff71c7c">1주차</a></li>
     <li><a href="">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
