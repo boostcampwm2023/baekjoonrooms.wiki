@@ -1,6 +1,6 @@
 # 🦊 What's your ETA?
 
-- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%8C%80-eta-%EC%86%8C%EA%B0%9C">팀 소개</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a>
 
 # 🌩️ 백준룸즈
 
