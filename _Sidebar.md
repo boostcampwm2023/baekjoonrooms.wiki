@@ -4,7 +4,7 @@
 
 # 🌩️ 백준룸즈
 
-- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">프로젝트 소개</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">프로젝트 소개</a>
 
 - <a href="">기획 및 디자인</a>
 
