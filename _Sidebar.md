@@ -22,7 +22,7 @@
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a>
 
-# 📝 팀 기록
+# 📝 기록
 
 <details>
   <summary>데일리 스크럼</summary>
