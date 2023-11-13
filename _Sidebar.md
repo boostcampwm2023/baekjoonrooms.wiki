@@ -40,7 +40,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1107-%ED%9A%8C%EC%9D%98%EB%A1%9D">1107 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1108-%ED%9A%8C%EC%9D%98%EB%A1%9D">1108 회의록</a></li>
-    <li><a href="">1109 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1109-%ED%9A%8C%EC%9D%98%EB%A1%9D">1109 회의록</a></li>
     <li><a href="">1110 회의록</a></li>
   </ul>
 </details>
