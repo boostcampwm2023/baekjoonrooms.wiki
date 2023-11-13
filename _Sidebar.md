@@ -27,7 +27,6 @@
 <details>
   <summary>데일리 스크럼</summary>
   <ul>
-    <li><a href="">1주차</a></li>
     <li><a href="">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
@@ -49,7 +48,6 @@
 <details>
   <summary>스프린트 계획 회의</summary>
   <ul>
-    <li><a href="">1주차</a></li>
     <li><a href="">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
