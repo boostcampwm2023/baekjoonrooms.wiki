@@ -71,7 +71,7 @@
 <details>
   <summary>개인 회고</summary>
   <ul>
-    <li><a href="">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">1주차</a></li>
     <li><a href="">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
