@@ -48,7 +48,7 @@
 <details>
   <summary>스프린트 계획 회의</summary>
   <ul>
-    <li><a href="">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
     <li><a href="">5주차</a></li>
