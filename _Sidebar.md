@@ -61,7 +61,7 @@
   <summary>팀 회고</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차</a></li>
-    <li><a href="">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차</a></li>
     <li><a href="">4주차</a></li>
     <li><a href="">5주차</a></li>
     <li><a href="">6주차</a></li>
