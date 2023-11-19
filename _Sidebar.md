@@ -10,7 +10,7 @@
 
 - <a href="">아키텍쳐 구조도</a>
 
-- <a href="">기술 스택</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a>
 
 - <a href="">API 명세서</a>
 
