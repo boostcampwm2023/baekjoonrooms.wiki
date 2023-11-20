@@ -95,5 +95,6 @@
 # 🐾 개발 문서
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EB%B0%B1%EC%A4%80%EB%A3%B8%EC%A6%88%EC%99%80-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98">백준룸즈와 익스텐션</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/Tanstack-Query-%EC%9D%98-QueryErrorResetBoundary">Tanstackquery와 queryErrorResetBoundary</a>
 
 <br/>
