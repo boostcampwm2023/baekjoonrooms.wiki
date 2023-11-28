@@ -107,3 +107,6 @@ socket.on('receive_message', function (data) {
     addMessageToUI(data.message);
 });
 ```
+
+
+[구현 링크 Repo](https://github.com/glowisn/socket_io_optimistic_update)
