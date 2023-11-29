@@ -97,5 +97,6 @@
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EB%B0%B1%EC%A4%80%EB%A3%B8%EC%A6%88%EC%99%80-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98">백준룸즈와 익스텐션</a>
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/Tanstack-Query-%EC%9D%98-QueryErrorResetBoundary">Tanstackquery의 QueryErrorResetBoundary</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/Socket.IO%EC%99%80-Optimistic-Update%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B5%AC%ED%98%84">Socket.IO와 Optimistic Update를 활용한 실시간 채팅 애플리케이션 구현</a>
 
 <br/>
