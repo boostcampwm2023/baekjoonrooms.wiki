@@ -89,7 +89,7 @@
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">2주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">3주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">4주차</a></li>
-    <li><a href="">5주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">5주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/6%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">6주차</a></li>
   </ul>
 </details>
