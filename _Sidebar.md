@@ -12,7 +12,7 @@
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a>
 
-- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a>
+- <a href="https://api.baekjoonrooms.com/api">API 명세서</a>
 
 - <a href="https://github.com/orgs/boostcampwm2023/projects/42/views/2">백로그</a>
 
