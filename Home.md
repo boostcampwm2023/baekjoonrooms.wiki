@@ -1,6 +1,9 @@
 <p align="center">
-<img width=222 height=auto src="https://github.com/boostcampwm2023/web15-BaekjoonRooms/assets/74997112/bbbe034f-1b8b-4fce-8101-1dc021ade41d" alt="백준룸즈 아이콘"/>
+<img width=30% height=auto src="https://github.com/boostcampwm2023/web15-BaekjoonRooms/assets/74997112/d154ee99-e3e7-4e11-8252-b6220387e9eb" alt="백준룸즈 기본 아이콘"/>
+<img width=30% height=auto src="https://github.com/boostcampwm2023/web15-BaekjoonRooms/assets/74997112/6d8c7a08-b87d-48af-855c-02f309a019c8" alt="백준룸즈 다크 아이콘"/>
 </p>
+
+<p align="center">
 
 ## 프로젝트 소개
 
@@ -117,3 +120,5 @@ git clone https://github.com/boostcampwm2023/web15-BaekjoonRooms.git
         </tr>
     </tbody>
 </table>
+
+</p>
