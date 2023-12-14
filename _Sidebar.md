@@ -8,7 +8,7 @@
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8">기획 및 디자인</a>
 
-- <a href="">아키텍쳐 구조도</a>
+- <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EA%B5%AC%EC%A1%B0%EB%8F%84">아키텍쳐 구조도</a>
 
 - <a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a>
 
