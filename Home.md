@@ -3,8 +3,6 @@
 <img width=30% height=auto src="https://github.com/boostcampwm2023/web15-BaekjoonRooms/assets/74997112/6d8c7a08-b87d-48af-855c-02f309a019c8" alt="백준룸즈 다크 아이콘"/>
 </p>
 
-<p align="center">
-
 ## 프로젝트 소개
 
 **백준룸즈**는 [LeetRooms](https://leetrooms.com/)에서 영감을 받아 [백준](https://www.acmicpc.net/)에서 동일한 기능을 제공하기 위한 프로젝트입니다.
@@ -120,5 +118,3 @@ git clone https://github.com/boostcampwm2023/web15-BaekjoonRooms.git
         </tr>
     </tbody>
 </table>
-
-</p>
