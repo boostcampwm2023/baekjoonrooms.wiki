@@ -7,7 +7,7 @@
 
 [백준룸즈 사이트로 가기](https://baekjoonrooms.com/intro)
 
-## 프로젝트 소개
+## 백준룸즈 소개
 
 **백준룸즈**는 [LeetRooms](https://leetrooms.com/)에서 영감을 받아 [백준](https://www.acmicpc.net/)에서 동일한 기능을 제공하기 위한 프로젝트입니다.
 
