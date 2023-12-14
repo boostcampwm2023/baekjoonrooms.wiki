@@ -37,19 +37,6 @@
 
 [백준룸즈 위키](https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki)
 
-## 익스텐션 설치 가이드
-
-```shell
-git clone https://github.com/boostcampwm2023/web15-BaekjoonRooms.git
-```
-
-- 저장소 클론
-- chrome 접속
-- `확장프로그램 관리`로 이동
-- `개발자 모드`로 전환
-- `압축해제된 확장 프로그램을 로드합니다.` 클릭
-- `../web15-BaekjoonRooms/extension` 선택
-
 ## 기술 스택
 
 ### FE
