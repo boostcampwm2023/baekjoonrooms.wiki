@@ -1,4 +1,6 @@
-# BaekjoonRooms
+<p align="center">
+<img width=222 height=auto src="https://github.com/boostcampwm2023/web15-BaekjoonRooms/assets/74997112/bbbe034f-1b8b-4fce-8101-1dc021ade41d" alt="백준룸즈 아이콘"/>
+</p>
 
 ## 프로젝트 소개
 
