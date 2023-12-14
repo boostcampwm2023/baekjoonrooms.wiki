@@ -45,6 +45,7 @@
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1113-%ED%9A%8C%EC%9D%98%EB%A1%9D">1113 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1120-%ED%9A%8C%EC%9D%98%EB%A1%9D">1120 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1204-%ED%9A%8C%EC%9D%98%EB%A1%9D">1204 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web15-BaekjoonRooms/wiki/1214-%ED%9A%8C%EC%9D%98%EB%A1%9D">1214 회의록</a></li>
   </ul>
 </details>
 
